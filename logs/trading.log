@@ -1,0 +1,4 @@
+2026-03-19 20:49:00,313 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-03-19 20:49:00,313 - INFO - Response: {'orderId': 100420, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': '65000'}
+2026-03-19 20:49:15,082 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 60000.0}
+2026-03-19 20:49:15,082 - INFO - Response: {'orderId': 653940, 'status': 'NEW', 'executedQty': 0.001, 'avgPrice': 60000.0}
